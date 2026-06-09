@@ -1,0 +1,26 @@
+╔══════════════════════════════════════════════════════════╗
+║       MiniMax Token Plan  ·  Claude Code               ║
+╚══════════════════════════════════════════════════════════╝
+
+  general
+  5h limit  ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱   71% used  left 1h 22m
+  weekly    ▰▰▰▰▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱▱   23% used  left 135h 22m
+
+  data: https://api.minimax.io/v1/token_plan/remains
+  tip:  добавь скрипт в statusLine — будет висеть внизу всегда
+
+
+Edge cases:
+───────────
+1) 5h почти кончился (90% used, 1h до сброса)
+   ▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱   90% used  left 1h 0m   ← красный
+
+2) Weekly на середине (55% used)
+   ▰▰▰▰▰▰▰▰▰▰▰▱▱▱▱▱▱▱▱▱   55% used  left 24h 0m   ← жёлтый
+
+3) Только video-план (status 3)
+   ⚠ Активный 5h план не найден. Все записи:
+     • video [status=3] 5h:100% week:100%
+
+4) API 401
+   ✗ API error: invalid api key
